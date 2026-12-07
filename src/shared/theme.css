@@ -1,0 +1,9 @@
+/* 디자인(보리 학생/관리자.html)의 CSS 변수 그대로. 스킨은 cs(기본)만 쓴다. */
+body{margin:0}*{box-sizing:border-box}
+a{color:var(--accent,#006ce0);text-decoration:none}a:hover{color:var(--accent-h,#004a9e);text-decoration:underline}
+input,select,button,textarea{font:inherit;color:inherit}
+[data-borya]{--bg:#f8f8fa;--panel:#fff;--side:#fff;--border:#c6c6cd;--divider:#e9e9ed;--card-bd:transparent;--shadow:0 1px 1px 0 rgba(0,28,36,.3),1px 1px 1px 0 rgba(0,28,36,.15),-1px 1px 1px 0 rgba(0,28,36,.15);--text:#0f141a;--muted:#656871;--accent:#006ce0;--accent-h:#004a9e;--on-accent:#fff;--hdr:#0f141a;--hdr-fg:#fff;--hdr-muted:#b4b4bb;--hdr-bd:transparent;--hdr-ctl:#2a323d;--radius:16px;--ctl-r:8px;--btn-r:20px;--btn-bw:2px;--btn-bd:var(--accent);--btn-fg:var(--accent);--btn-fw:700;--th-fg:#0f141a;--th-fw:700;--th-size:14px;--nav-a-bg:transparent;--nav-a-fg:#006ce0;--nav-a-fw:700;--input-bd:#8c8c94;--input-bg:#fff;--ok:#00802f;--warn:#855900;--err:#db0000;--info:#006ce0;--neutral:#656871;--c1:#688ae8;--c2:#c33d69;--c3:#2ea597;--c4:#8456ce;--c5:#e07941;--font:'Open Sans','Noto Sans KR',sans-serif;--h-fw:700;--hover:#f3f3f7;--track:#e9e9ed;--bmix:0%;--bpad:0;--seg-bg:transparent;--seg-bd:#8c8c94}
+[data-borya][data-theme="dark"]{--bg:#0f141a;--panel:#161d26;--side:#161d26;--border:#656871;--divider:#2a323d;--shadow:0 1px 1px rgba(0,0,0,.5),0 0 0 1px #2a323d;--text:#dedee3;--muted:#a4a4ad;--accent:#42b4ff;--accent-h:#75cfff;--on-accent:#0f141a;--hdr:#0a0d11;--th-fg:#dedee3;--nav-a-fg:#42b4ff;--input-bd:#656871;--input-bg:#0f141a;--ok:#2bb534;--warn:#ffe347;--err:#ff7a7a;--info:#42b4ff;--neutral:#a4a4ad;--hover:#1f2833;--track:#2a323d;--seg-bd:#656871}
+html,body,#root{min-height:100%}
+@keyframes bori-spin{to{transform:rotate(360deg)}}
+@keyframes bori-pulse{0%,100%{opacity:1}50%{opacity:.4}}
