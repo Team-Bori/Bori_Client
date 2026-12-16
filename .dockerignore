@@ -1,0 +1,5 @@
+.git
+.omc
+node_modules
+dist
+.env.local
